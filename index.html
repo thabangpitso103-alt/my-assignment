@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Basotho Cultural Heritage</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+        }
+
+        h1 {
+            color: #4A90E2;
+            font-size: 2.5em;
+        }
+
+        p {
+            font-size: 1.2em;
+        }
+
+        img {
+            width: 80%;
+            height: auto;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #4A90E2;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background-color: #357ABD;
+        }
+
+        #additionalInfo {
+            display: none;
+            margin-top: 20px;
+            background-color: #fff;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            text-align: left;
+            width: 60%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .return-button {
+            font-size: 1.2em;
+            margin-top: 30px;
+            color: #333;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .return-button:hover {
+            color: #4A90E2;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to Basotho Cultural Heritage</h1>
+    <p>Explore the rich cultural heritage of the Basotho people.</p>
+
+    <!-- Image Section with Hover Effect -->
+    <img src="C:\Users\User\Desktop\901020406_CulturalHeritage\images\OIP.jfif" alt="Basotho Cultural Image" />
+
+    <br><br>
+
+    <!-- Button to Display Additional Information -->
+    <button onclick="showInfo()">Learn More About Basotho Culture</button>
+
+    <!-- Hidden Info Section -->
+    <div id="additionalInfo">
+        <h3>About the Basotho Culture</h3>
+        <p>The Basotho are an ethnic group native to Southern Africa, primarily found in Lesotho and parts of South Africa. They are known for their rich traditions, music, dance, and their unique language, Sesotho. The traditional attire, including the Basotho blanket, plays a key role in their cultural identity.</p>
+    </div>
+
+    <br>
+
+   <!-- Link to Return to Main Page -->
+<a href="file:///C:/Users/User/Desktop/901020406_CulturalHeritage/home.html" class="return-button">Click here to view the Website</a>
+
+
+
+    <!-- Link to External Site (GitHub) -->
+    <p>View the live Website here:</p>
+    <a href="https://github.com/thabangpitso103-alt/Basotho-web" target="_blank">
+        GitHub - Basotho Culture Project
+    </a>
+
+    <!-- JavaScript Function to Show Additional Info -->
+    <script>
+        function showInfo() {
+            var infoDiv = document.getElementById('additionalInfo');
+            if (infoDiv.style.display === "none" || infoDiv.style.display === "") {
+                infoDiv.style.display = "block";
+            } else {
+                infoDiv.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+</html>
+
+
+
+
+
